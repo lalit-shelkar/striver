@@ -1,0 +1,33 @@
+
+PROBLEM :
+Count digits in a number
+
+Problem Statement: Given an integer N, return the number of digits in N.
+
+Algorithm:
+NUMBER MIGHT BE NEGATIVE, SO TAKE ABSOLUTE VALUE OF N BEFORE STARTING THE WHILE LOOP.
+ALSO ABS WILL NOT WORK FOR INTEGER.MIN_VALUE HENCE N!=0 IS USED NOT N>0 (math.abs(Integer.MIN_VALUE) = Integer.MIN_VALUE=same value)
+BUT ABOVE ALGORITHM WILL NOT WORK FOR N = 0, SO WE NEED TO HANDLE THAT CASE SEPARATELY.
+
+INITIALZE COUNTER = 0
+IF N is equal to 0 THEN
+    RETURN 1
+END IF
+WHILE N is not equal to 0 DO
+    INCREMENT COUNTER by 1
+    DIVIDE N by 10 (integer division) 
+END WHILE
+
+RETURN COUNTER
+
+Tc : O(log10(n))  SC: O(1)  loop will run no of digits times  O(log10(n)+1) = O(log10(n))
+we ignore constant and base of log
+
+Optimized Algorithm:
+digits=int(log10(abs(N)))+1
+x=log10(n) hence  10^x=n
+n=9 ; x=0 
+n=10 ; x=1
+n=1000; x=3  hence we add + 1
+
+Tc : O(1)  SC: O(1)  log10 is a constant time operation

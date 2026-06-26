@@ -1,0 +1,11 @@
+we want to find all divisiors of number
+
+Brute force :
+- run loop half of numeber to check who divides completely , half coz after n/2 no number can divides
+TC: O(N)
+
+
+Optimal:
+divisor below √n has a matching pair above √n
+- run loop only sqrt of number
+- check num%i== 0 if so print and check it pair(num/i) if its not same as i then print it also

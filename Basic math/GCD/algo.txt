@@ -1,0 +1,17 @@
+greatest common divisior
+
+Brute force:  TC: O(min(n1,n2))
+-run loop i=1 ; i=<n ; i++   where n is small number
+-check if number divides completly both number 
+- if yes then return it if there is none return 1; 
+
+Mistakes : 
+i thought only we will iterate through half of small number but in case of 10,100 10 is gcd
+
+Optimal : 
+using eucledean principal : gcd of two numbers does not change if larger number is replaced by remainder when divided 
+by smaller number.
+eg. 10 and 15 -->> 10 and 5 
+
+tc : O(logn)
+

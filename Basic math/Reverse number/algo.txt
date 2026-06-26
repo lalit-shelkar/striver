@@ -1,0 +1,17 @@
+Reverse Digits of A Number
+Problem Statement: Given an integer N return the reverse of the given number.
+Note: If a number has trailing zeros, then its reverse will not include them.
+For e.g , reverse of 10400 will be 401 instead of 00401.
+
+we know n%10 gives last Digits
+so we can get last digit and concat it as string 
+and we keep reducing number by dividing 10 and repeat process until number !=0
+ we will hande edge case if n=0;
+
+-- math method
+- result =0
+- get last digit by modulo
+- add last digit + res * 10 store in res 
+- before storing check edge case of intger overflow 
+
+TC :
